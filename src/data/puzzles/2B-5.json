@@ -1,0 +1,4 @@
+{ "id": "2B-5", "chapter": "ch2B", "name": "꽃잎 편지", "kind": "rest", "size": 3,
+  "grid": [". I1 .", "I0 X0 I0", ". I1 ."],
+  "objects": [ { "type": "source", "r": 1, "c": -1, "open": "E", "color": "rose" },
+    { "type": "target", "r": -1, "c": 1, "open": "S", "color": "rose" }, { "type": "target", "r": 1, "c": 3, "open": "W", "color": "rose" }, { "type": "target", "r": 3, "c": 1, "open": "N", "color": "rose" } ] }

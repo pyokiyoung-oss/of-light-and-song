@@ -1,0 +1,9 @@
+{ "id": "2B-6", "chapter": "ch2B", "name": "안개 속 무지개", "kind": "finale", "size": 5,
+  "grid": ["!L1 @ L1 . !I0", "I1 . ~ . @", "T2 T0 T3 I0 @", ". . I1 ~ .", "~ . T1 . ."],
+  "objects": [ { "type": "source", "r": 2, "c": -1, "open": "E", "color": "amber" },
+    { "type": "filter", "r": 0, "c": 1, "open": "WE", "color": "amber" },
+    { "type": "filter", "r": 1, "c": 4, "open": "NS", "color": "rose" },
+    { "type": "fruit", "r": 2, "c": 4, "open": "WN", "color": "rose" },
+    { "type": "target", "r": -1, "c": 2, "open": "S", "color": "amber" },
+    { "type": "target", "r": -1, "c": 4, "open": "S", "color": "rose" },
+    { "type": "target", "r": 5, "c": 2, "open": "N", "color": "coral" } ] }

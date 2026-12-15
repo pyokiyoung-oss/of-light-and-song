@@ -1,0 +1,53 @@
+{
+ "id": "3-1",
+ "chapter": "ch3",
+ "name": "보이지 않는 문",
+ "kind": "normal",
+ "size": 4,
+ "grid": [
+  ". L0 @ ?L1",
+  "I0 L2 . ?I1",
+  ". . . ?I0",
+  ". . . ?I0"
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": 1,
+   "c": -1,
+   "open": "E"
+  },
+  {
+   "type": "crystal",
+   "r": 0,
+   "c": 2,
+   "open": "WE",
+   "hidden": [
+    {
+     "r": 0,
+     "c": 3
+    },
+    {
+     "r": 1,
+     "c": 3
+    },
+    {
+     "r": 2,
+     "c": 3
+    },
+    {
+     "r": 3,
+     "c": 3
+    }
+   ]
+  },
+  {
+   "type": "target",
+   "r": 4,
+   "c": 3,
+   "open": "N",
+   "glyph": 0
+  }
+ ],
+ "bonus": null
+}

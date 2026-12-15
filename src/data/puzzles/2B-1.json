@@ -1,0 +1,4 @@
+{ "id": "2B-1", "chapter": "ch2B", "name": "색을 잃은 꽃", "kind": "normal", "size": 3,
+  "grid": ["L1 T2 L2", "T3 . T1", "L0 T0 L3"],
+  "objects": [ { "type": "source", "r": 1, "c": -1, "open": "E", "color": "amber" }, { "type": "source", "r": 1, "c": 3, "open": "W", "color": "rose" },
+    { "type": "target", "r": -1, "c": 1, "open": "S", "color": "rose" }, { "type": "target", "r": 3, "c": 1, "open": "N", "color": "amber" } ] }

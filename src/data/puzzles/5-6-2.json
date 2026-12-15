@@ -1,0 +1,47 @@
+{
+ "id": "5-6-2",
+ "chapter": "ch5",
+ "name": "다시 흐르는 노래",
+ "kind": "finale",
+ "size": 5,
+ "bonus": null,
+ "grid": [
+  "@ *M0 ~ *M0 *I0",
+  "!I0 M1 . ~ .",
+  "I0 !I1 I0 T0 .",
+  "L1 . . !I0 .",
+  "L3 *I0 *I0 *T1 @"
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": -1,
+   "c": 1,
+   "open": "S"
+  },
+  {
+   "type": "wind",
+   "r": 0,
+   "c": 0,
+   "dir": "N"
+  },
+  {
+   "type": "wind",
+   "r": 4,
+   "c": 4,
+   "dir": "S"
+  },
+  {
+   "type": "target",
+   "r": 2,
+   "c": -1,
+   "open": "E"
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 0,
+   "open": "N"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "4A-4",
+ "chapter": "ch4A",
+ "name": "별빛의 악보",
+ "kind": "normal",
+ "size": 5,
+ "grid": [
+  "?L0 ?I0 @ ?I0 ?L0",
+  "@ . . . ?I1",
+  "@ I0 T0 @ ?L0",
+  ". . I1 . .",
+  ". . L0 . ."
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": 2,
+   "c": -1,
+   "open": "E"
+  },
+  {
+   "type": "bell",
+   "r": 2,
+   "c": 0,
+   "open": "WE",
+   "note": 5,
+   "order": 1
+  },
+  {
+   "type": "bell",
+   "r": 0,
+   "c": 2,
+   "open": "EW",
+   "note": 7,
+   "order": 2
+  },
+  {
+   "type": "bell",
+   "r": 1,
+   "c": 0,
+   "open": "NW",
+   "note": 9,
+   "order": 3
+  },
+  {
+   "type": "crystal",
+   "r": 2,
+   "c": 3,
+   "open": "WE",
+   "hidden": [
+    {
+     "r": 2,
+     "c": 4
+    },
+    {
+     "r": 1,
+     "c": 4
+    },
+    {
+     "r": 0,
+     "c": 4
+    },
+    {
+     "r": 0,
+     "c": 3
+    },
+    {
+     "r": 0,
+     "c": 1
+    },
+    {
+     "r": 0,
+     "c": 0
+    }
+   ]
+  },
+  {
+   "type": "target",
+   "r": 1,
+   "c": -1,
+   "open": "E",
+   "glyph": 0
+  }
+ ],
+ "bonus": {
+  "type": "visitAll",
+  "cells": [
+   {
+    "r": 4,
+    "c": 2
+   }
+  ]
+ }
+}

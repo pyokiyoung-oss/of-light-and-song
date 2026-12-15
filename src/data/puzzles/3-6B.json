@@ -1,0 +1,91 @@
+{
+ "id": "3-6B",
+ "chapter": "ch3",
+ "name": "라엔의 작업실",
+ "kind": "finale",
+ "size": 5,
+ "grid": [
+  "L0 @ T0 @ L0",
+  "!I0 . . . @",
+  "T0 . ?L0 @ ?T0",
+  "L1 @ T0 . .",
+  ". . !I0 . ."
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": -1,
+   "c": 2,
+   "open": "S",
+   "color": "amber"
+  },
+  {
+   "type": "filter",
+   "r": 0,
+   "c": 1,
+   "open": "WE",
+   "color": "amber"
+  },
+  {
+   "type": "filter",
+   "r": 0,
+   "c": 3,
+   "open": "WE",
+   "color": "rose"
+  },
+  {
+   "type": "filter",
+   "r": 3,
+   "c": 1,
+   "open": "WE",
+   "color": "amber"
+  },
+  {
+   "type": "filter",
+   "r": 2,
+   "c": 3,
+   "open": "WE",
+   "color": "rose"
+  },
+  {
+   "type": "crystal",
+   "r": 1,
+   "c": 4,
+   "open": "NS",
+   "color": "rose",
+   "hidden": [
+    {
+     "r": 2,
+     "c": 4
+    },
+    {
+     "r": 2,
+     "c": 2
+    }
+   ]
+  },
+  {
+   "type": "target",
+   "r": 2,
+   "c": -1,
+   "open": "E",
+   "color": "amber"
+  },
+  {
+   "type": "target",
+   "r": 2,
+   "c": 5,
+   "open": "W",
+   "color": "rose",
+   "glyph": 0
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 2,
+   "open": "N",
+   "color": "coral"
+  }
+ ],
+ "bonus": null
+}

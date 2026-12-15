@@ -1,0 +1,4 @@
+{ "id": "2A-2", "chapter": "ch2A", "name": "두 번째 달", "kind": "normal", "size": 4,
+  "grid": ["T3 M0 . .", "I1 I1 . ~", "L2 M0 I0 L0", ". L3 I0 T0"],
+  "objects": [ { "type": "source", "r": 0, "c": -1, "open": "E" }, { "type": "target", "r": 4, "c": 3, "open": "N" } ],
+  "bonus": { "type": "visitAll", "cells": [ { "r": 1, "c": 0 }, { "r": 3, "c": 2 } ] } }

@@ -1,0 +1,4 @@
+{ "id": "2A-3", "chapter": "ch2A", "name": "물 위의 빛", "kind": "normal", "size": 4,
+  "grid": ["T0 I0 M0 .", "I1 ~ ~ .", "M0 ~ ~ M0", ". ~ M0 T0"],
+  "objects": [ { "type": "source", "r": 0, "c": -1, "open": "E" }, { "type": "target", "r": 4, "c": 3, "open": "N" } ],
+  "bonus": { "type": "visitAll", "cells": [ { "r": 0, "c": 1 }, { "r": 1, "c": 2 } ] } }

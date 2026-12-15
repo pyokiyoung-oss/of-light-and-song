@@ -1,0 +1,59 @@
+{
+ "id": "4A-6",
+ "chapter": "ch4A",
+ "name": "신목의 연주",
+ "kind": "finale",
+ "size": 5,
+ "grid": [
+  "L0 @ T0 !I1 L0",
+  "!I0 . I1 . @",
+  "!I0 L0 I1 L0 I1",
+  "L1 @ L0 . !I0",
+  ". . !I0 . I1"
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": -1,
+   "c": 2,
+   "open": "S"
+  },
+  {
+   "type": "bell",
+   "r": 0,
+   "c": 1,
+   "open": "WE",
+   "note": 5,
+   "order": 1
+  },
+  {
+   "type": "bell",
+   "r": 1,
+   "c": 4,
+   "open": "NS",
+   "note": 7,
+   "order": 2
+  },
+  {
+   "type": "bell",
+   "r": 3,
+   "c": 1,
+   "open": "WE",
+   "note": 9,
+   "order": 3
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 2,
+   "open": "N"
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 4,
+   "open": "N"
+  }
+ ],
+ "bonus": null
+}

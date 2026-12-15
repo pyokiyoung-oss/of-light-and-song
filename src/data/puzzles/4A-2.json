@@ -1,0 +1,52 @@
+{
+ "id": "4A-2",
+ "chapter": "ch4A",
+ "name": "작은 화답",
+ "kind": "normal",
+ "size": 4,
+ "grid": [
+  "T0 I0 @ L0",
+  "I1 . I1 I1",
+  "@ . I1 I0",
+  "L1 I0 L1 I1"
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": 0,
+   "c": -1,
+   "open": "E"
+  },
+  {
+   "type": "bell",
+   "r": 2,
+   "c": 0,
+   "open": "NS",
+   "note": 5,
+   "order": 1
+  },
+  {
+   "type": "bell",
+   "r": 0,
+   "c": 2,
+   "open": "WSE",
+   "note": 8,
+   "order": 2
+  },
+  {
+   "type": "target",
+   "r": 4,
+   "c": 3,
+   "open": "N"
+  }
+ ],
+ "bonus": {
+  "type": "visitAll",
+  "cells": [
+   {
+    "r": 0,
+    "c": 1
+   }
+  ]
+ }
+}

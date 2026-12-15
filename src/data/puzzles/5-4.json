@@ -1,0 +1,82 @@
+{
+ "id": "5-4",
+ "chapter": "ch5",
+ "name": "기억의 등불",
+ "kind": "normal",
+ "size": 5,
+ "grid": [
+  "L1 !I1 @ ?I0 ?L0",
+  "!I0 . T1 . ?I1",
+  "L3 v v v @",
+  "!I0 . I0 . .",
+  "L3 !I1 T3 !I1 !I1"
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": -1,
+   "c": 0,
+   "open": "S"
+  },
+  {
+   "type": "crystal",
+   "r": 0,
+   "c": 2,
+   "open": "WE",
+   "hidden": [
+    {
+     "r": 0,
+     "c": 3
+    },
+    {
+     "r": 0,
+     "c": 4
+    },
+    {
+     "r": 1,
+     "c": 4
+    }
+   ]
+  },
+  {
+   "type": "seed",
+   "r": 2,
+   "c": 4,
+   "open": "N",
+   "grow": {
+    "open": "NW",
+    "vines": [
+     {
+      "r": 2,
+      "c": 3,
+      "open": "WE"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "open": "WE"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "open": "WE"
+     }
+    ]
+   }
+  },
+  {
+   "type": "target",
+   "r": 4,
+   "c": 5,
+   "open": "W",
+   "glyph": 0
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 2,
+   "open": "N"
+  }
+ ],
+ "bonus": null
+}

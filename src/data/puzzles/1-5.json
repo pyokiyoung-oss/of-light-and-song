@@ -1,0 +1,4 @@
+{ "id": "1-5", "chapter": "ch1", "name": "이끼 위의 낮잠", "kind": "rest", "size": 3,
+  "grid": [ ". I1 .", "I0 T0 .", ". I1 ." ],
+  "objects": [ { "type": "source", "r": 1, "c": -1, "open": "E" }, { "type": "target", "r": -1, "c": 1, "open": "S" }, { "type": "target", "r": 3, "c": 1, "open": "N" } ],
+  "bonus": null }

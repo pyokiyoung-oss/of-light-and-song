@@ -1,0 +1,111 @@
+{
+ "id": "encore",
+ "chapter": "encore",
+ "name": "우리의 노래",
+ "kind": "finale",
+ "size": 6,
+ "grid": [
+  "T1 @ I0 @ ?L3 .",
+  "@ . . . ?I0 .",
+  "I0 . . . M0 ~",
+  "@ v v @ L1 .",
+  ". . @ . I1 .",
+  "*I0 *I1 *T0 *I0 *L1 @"
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": -1,
+   "c": 0,
+   "open": "S",
+   "color": "amber"
+  },
+  {
+   "type": "bell",
+   "r": 0,
+   "c": 1,
+   "open": "WE",
+   "note": 5,
+   "order": 1
+  },
+  {
+   "type": "crystal",
+   "r": 0,
+   "c": 3,
+   "open": "WE",
+   "hidden": [
+    {
+     "r": 0,
+     "c": 4
+    },
+    {
+     "r": 1,
+     "c": 4
+    }
+   ]
+  },
+  {
+   "type": "filter",
+   "r": 1,
+   "c": 0,
+   "open": "NS",
+   "color": "rose"
+  },
+  {
+   "type": "seed",
+   "r": 3,
+   "c": 0,
+   "open": "N",
+   "grow": {
+    "open": "NE",
+    "vines": [
+     {
+      "r": 3,
+      "c": 1,
+      "open": "WE"
+     },
+     {
+      "r": 3,
+      "c": 2,
+      "open": "WE"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bell",
+   "r": 3,
+   "c": 3,
+   "open": "WE",
+   "note": 7,
+   "order": 2
+  },
+  {
+   "type": "bell",
+   "r": 4,
+   "c": 2,
+   "open": "NS",
+   "note": 9,
+   "order": 3
+  },
+  {
+   "type": "wind",
+   "r": 5,
+   "c": 5,
+   "dir": "S"
+  },
+  {
+   "type": "target",
+   "r": 2,
+   "c": 6,
+   "open": "W"
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": -1,
+   "open": "E"
+  }
+ ],
+ "bonus": null
+}

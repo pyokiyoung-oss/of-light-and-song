@@ -1,0 +1,43 @@
+{
+ "id": "5-1",
+ "chapter": "ch5",
+ "name": "강이 끝나는 곳",
+ "kind": "normal",
+ "size": 5,
+ "grid": [
+  "!L1 !I1 T2 !I1 L2",
+  "!I0 . !I0 T2 .",
+  "T3 . L2 !I1 L1",
+  "!I0 . L2 . !I0",
+  "!L0 !I1 !I1 !I1 T1"
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": 2,
+   "c": -1,
+   "open": "E"
+  },
+  {
+   "type": "target",
+   "r": -1,
+   "c": 4,
+   "open": "S"
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 4,
+   "open": "N"
+  }
+ ],
+ "bonus": {
+  "type": "visitAll",
+  "cells": [
+   {
+    "r": 2,
+    "c": 3
+   }
+  ]
+ }
+}

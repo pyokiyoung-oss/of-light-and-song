@@ -1,0 +1,9 @@
+node_modules
+dist
+*.log
+art/fonts/*.ttf
+dist-single
+빛이흐르는숲.html
+listen/
+research_notes/
+reports/

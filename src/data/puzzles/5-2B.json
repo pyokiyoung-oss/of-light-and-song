@@ -1,0 +1,52 @@
+{
+ "id": "5-2B",
+ "chapter": "ch5",
+ "name": "첫 번째 등불",
+ "kind": "normal",
+ "size": 5,
+ "grid": [
+  "!L1 @ !I1 T3 L3",
+  "!I0 !T0 . I1 @",
+  "T3 . L3 T3 L3",
+  "!I0 !L1 !I0 !I0 !I0",
+  "!L0 !I1 L0 !I0 L3"
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": 2,
+   "c": -1,
+   "open": "E",
+   "color": "amber"
+  },
+  {
+   "type": "filter",
+   "r": 0,
+   "c": 1,
+   "open": "WE",
+   "color": "rose"
+  },
+  {
+   "type": "filter",
+   "r": 1,
+   "c": 4,
+   "open": "NS",
+   "color": "rose"
+  },
+  {
+   "type": "target",
+   "r": 2,
+   "c": 5,
+   "open": "W",
+   "color": "rose"
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 3,
+   "open": "N",
+   "color": "coral"
+  }
+ ],
+ "bonus": null
+}

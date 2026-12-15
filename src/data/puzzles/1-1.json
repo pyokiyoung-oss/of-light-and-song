@@ -1,0 +1,17 @@
+{
+  "id": "1-1",
+  "chapter": "ch1",
+  "name": "첫 번째 빛",
+  "kind": "normal",
+  "size": 3,
+  "grid": [
+    ". . .",
+    "I0 I1 I0",
+    ". . ."
+  ],
+  "objects": [
+    { "type": "source", "r": 1, "c": -1, "open": "E" },
+    { "type": "target", "r": 1, "c": 3, "open": "W" }
+  ],
+  "bonus": null
+}

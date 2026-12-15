@@ -1,0 +1,36 @@
+{
+ "id": "4A-1",
+ "chapter": "ch4A",
+ "name": "첫 울림",
+ "kind": "normal",
+ "size": 4,
+ "grid": [
+  "I0 @ L1 .",
+  ". . I1 .",
+  ". T0 L3 L1",
+  ". . . I0"
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": 0,
+   "c": -1,
+   "open": "E"
+  },
+  {
+   "type": "bell",
+   "r": 0,
+   "c": 1,
+   "open": "WE",
+   "note": 7,
+   "order": 1
+  },
+  {
+   "type": "target",
+   "r": 4,
+   "c": 3,
+   "open": "N"
+  }
+ ],
+ "bonus": null
+}

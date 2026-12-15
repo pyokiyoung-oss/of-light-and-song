@@ -1,0 +1,43 @@
+{
+ "id": "4B-3",
+ "chapter": "ch4B",
+ "name": "바람을 기다리는 돌",
+ "kind": "normal",
+ "size": 5,
+ "grid": [
+  "*I0 *L0 @ *I0 *L0",
+  "!T0 . *L1 !L0 !I0",
+  "I0 I0 *T0 . !I1",
+  ". !I0 *I1 !L0 !I0",
+  "L0 I0 *T0 . ."
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": 2,
+   "c": -1,
+   "open": "E"
+  },
+  {
+   "type": "wind",
+   "r": 0,
+   "c": 2,
+   "dir": "E"
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 0,
+   "open": "N"
+  }
+ ],
+ "bonus": {
+  "type": "visitAll",
+  "cells": [
+   {
+    "r": 1,
+    "c": 2
+   }
+  ]
+ }
+}

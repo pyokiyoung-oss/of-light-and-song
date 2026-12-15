@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#1c2a2d" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Of Light and Song</title>
+    <meta name="claude:search" content="세로 화면용 힐링 퍼즐 게임 시험판. 수채화풍 이끼숲에서 엘프 문양이 새겨진 돌판을 탭해 돌려 빛샘에서 꽃봉오리까지 호박금빛 길을 잇는다. 등불이 걸린 나뭇잎 배 오두막이 메뉴이고, 이끼 정령 포롱이 힌트를 준다. 완성하면 이은 길이 하프 선율로 연주되고 풍경이 깨어난다. 파이프 회전 퍼즐 장르." />
+    <style>
+      @font-face { font-family: "Gowun Batang"; font-weight: 400; font-display: swap; src: url("assets/fonts/GowunBatang-Regular.woff2") format("woff2"); }
+      @font-face { font-family: "Gowun Batang"; font-weight: 700; font-display: swap; src: url("assets/fonts/GowunBatang-Bold.woff2") format("woff2"); }
+      @font-face { font-family: "Cormorant Garamond"; font-weight: 600; font-display: swap; src: url("assets/fonts/CormorantGaramond-SemiBold.woff2") format("woff2"); }
+      @font-face { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 500; font-display: swap; src: url("assets/fonts/CormorantGaramond-MediumItalic.woff2") format("woff2"); }
+      html, body {
+        margin: 0; padding: 0; height: 100%; overflow: hidden;
+        background: #0f171a; color: #e4dfce;
+        overscroll-behavior: none; touch-action: none;
+        -webkit-user-select: none; user-select: none;
+        -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
+        font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      }
+      body { position: fixed; inset: 0; }
+      #stage { position: absolute; top: 0; bottom: 0; left: 50%; transform: translateX(-50%); overflow: hidden; }
+      #game { display: block; width: 100%; height: 100%; touch-action: none; }
+      /* 화면 읽기 프로그램용 버튼: 보이지 않고 손가락 입력도 받지 않는다 (캔버스가 받는다) */
+      #a11y button { position: absolute; opacity: 0; pointer-events: none; border: 0; padding: 0; margin: 0; }
+      #safe { position: absolute; visibility: hidden; pointer-events: none;
+        padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+
+      /* 설정: 겉모습은 나무껍질 수첩, 안은 익숙한 메뉴 */
+      #settings { position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: center;
+        background: rgba(12, 18, 20, 0); pointer-events: none; transition: background 0.25s ease; }
+      #settings.open { background: rgba(12, 18, 20, 0.55); pointer-events: auto; }
+      #settings .book { width: min(92%, 420px); margin-bottom: calc(14px + env(safe-area-inset-bottom));
+        background: linear-gradient(160deg, #6a5340, #4a3a2c 55%, #3d3026); border-radius: 22px; padding: 10px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.45); transform: translateY(24px); opacity: 0;
+        transition: transform 0.25s ease, opacity 0.25s ease; }
+      #settings.open .book { transform: translateY(0); opacity: 1; }
+      #settings .page { background: radial-gradient(ellipse at 50% 30%, #f1e6cc, #dfcfac); color: #3e3326; border-radius: 14px; padding: 14px 16px 10px; font-family: "Gowun Batang", serif; max-height: 72vh; overflow-y: auto; }
+      #settings h2 { margin: 2px 0 10px; font: 700 19px/1.3 "Gowun Batang", serif; text-align: center; color: #4a3b2a; }
+      #settings .row { display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid rgba(80,64,44,0.15); }
+      #settings .row:last-of-type { border-bottom: none; }
+      #settings .label { font-size: 16px; }
+      #settings .ctl { display: flex; align-items: center; gap: 6px; }
+      #settings button { min-width: 48px; min-height: 48px; border: none; border-radius: 14px; background: #cdbf9f; color: #3e3326;
+        font-size: 15px; font-family: inherit; cursor: pointer; }
+      #settings button:active { background: #bfae8a; }
+      #settings .dots { display: flex; gap: 4px; width: 66px; justify-content: center; }
+      #settings .dot { width: 9px; height: 9px; border-radius: 50%; background: rgba(80,64,44,0.2); }
+      #settings .dot.on { background: #b8873e; }
+      #settings .toggle { min-width: 84px; }
+      #settings .toggle.on { background: #b9c99f; }
+      #settings .close { width: 100%; margin-top: 10px; background: #8fa47f; color: #1f2a1c; font-size: 16px; }
+    </style>
+  </head>
+  <body>
+    <div id="stage">
+      <canvas id="game" role="application"></canvas>
+      <div id="safe"></div>
+      <div id="settings" aria-hidden="true"></div>
+      <div id="a11y"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

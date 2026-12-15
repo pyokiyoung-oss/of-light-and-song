@@ -1,0 +1,60 @@
+{
+ "id": "3-4B",
+ "chapter": "ch3",
+ "name": "물든 수정",
+ "kind": "normal",
+ "size": 5,
+ "grid": [
+  "T0 !I1 !I1 L1 .",
+  "!I0 . L0 @ .",
+  "L3 @ L2 ?I1 .",
+  ". . . ?L3 ?L1",
+  ". . . . !I0"
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": 0,
+   "c": -1,
+   "open": "E",
+   "color": "amber"
+  },
+  {
+   "type": "filter",
+   "r": 2,
+   "c": 1,
+   "open": "WE",
+   "color": "rose"
+  },
+  {
+   "type": "crystal",
+   "r": 1,
+   "c": 3,
+   "open": "NWS",
+   "color": "rose",
+   "hidden": [
+    {
+     "r": 2,
+     "c": 3
+    },
+    {
+     "r": 3,
+     "c": 3
+    },
+    {
+     "r": 3,
+     "c": 4
+    }
+   ]
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 4,
+   "open": "N",
+   "color": "coral",
+   "glyph": 0
+  }
+ ],
+ "bonus": null
+}

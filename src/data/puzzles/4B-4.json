@@ -1,0 +1,77 @@
+{
+ "id": "4B-4",
+ "chapter": "ch4B",
+ "name": "날아온 씨앗",
+ "kind": "normal",
+ "size": 5,
+ "grid": [
+  "@ *I0 @ . I1",
+  "*I1 L1 T0 I0 L0",
+  "*I1 I1 . . .",
+  "@ L1 . . .",
+  "v . . . ."
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": -1,
+   "c": 4,
+   "open": "S"
+  },
+  {
+   "type": "wind",
+   "r": 0,
+   "c": 0,
+   "dir": "N"
+  },
+  {
+   "type": "seed",
+   "r": 0,
+   "c": 2,
+   "open": "S",
+   "grow": {
+    "open": "SE",
+    "vines": []
+   },
+   "land": {
+    "wind": 0,
+    "dir": "E"
+   }
+  },
+  {
+   "type": "seed",
+   "r": 3,
+   "c": 0,
+   "open": "E",
+   "grow": {
+    "open": "ES",
+    "vines": [
+     {
+      "r": 4,
+      "c": 0,
+      "open": "NS"
+     }
+    ]
+   },
+   "land": {
+    "wind": 0,
+    "dir": "S"
+   }
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 0,
+   "open": "N"
+  }
+ ],
+ "bonus": {
+  "type": "visitAll",
+  "cells": [
+   {
+    "r": 0,
+    "c": 2
+   }
+  ]
+ }
+}

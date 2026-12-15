@@ -1,0 +1,34 @@
+{
+ "id": "4B-1",
+ "chapter": "ch4B",
+ "name": "첫 바람",
+ "kind": "normal",
+ "size": 4,
+ "grid": [
+  ". . . .",
+  "*I0 *I0 L0 @",
+  ". . I1 .",
+  ". . I1 ."
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": 1,
+   "c": -1,
+   "open": "E"
+  },
+  {
+   "type": "wind",
+   "r": 1,
+   "c": 3,
+   "dir": "S"
+  },
+  {
+   "type": "target",
+   "r": 4,
+   "c": 2,
+   "open": "N"
+  }
+ ],
+ "bonus": null
+}

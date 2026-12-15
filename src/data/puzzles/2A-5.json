@@ -1,0 +1,3 @@
+{ "id": "2A-5", "chapter": "ch2A", "name": "고요한 물결", "kind": "rest", "size": 3,
+  "grid": ["I0 I1 M0", ". ~ ~", ". ~ ~"],
+  "objects": [ { "type": "source", "r": 0, "c": -1, "open": "E" }, { "type": "target", "r": 3, "c": 2, "open": "N" } ] }

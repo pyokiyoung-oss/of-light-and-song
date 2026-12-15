@@ -1,0 +1,22 @@
+{
+  "id": "1-4",
+  "chapter": "ch1",
+  "name": "빛을 품은 열매",
+  "kind": "normal",
+  "size": 4,
+  "grid": [
+    "L0 @ v v",
+    "L2 !I0 ~ @",
+    "T1 L1 ~ I1",
+    "L2 L0 ~ L2"
+  ],
+  "objects": [
+    { "type": "source", "r": 1, "c": -1, "open": "E" },
+    { "type": "target", "r": 4, "c": 1, "open": "N" },
+    { "type": "target", "r": 3, "c": 4, "open": "W" },
+    { "type": "seed", "r": 0, "c": 1, "open": "W",
+      "grow": { "open": "WE", "vines": [ { "r": 0, "c": 2, "open": "WE" }, { "r": 0, "c": 3, "open": "WS" } ] } },
+    { "type": "fruit", "r": 1, "c": 3, "open": "NS" }
+  ],
+  "bonus": {"type": "visitAll", "cells": [{"r": 1, "c": 1}, {"r": 2, "c": 1}]}
+}

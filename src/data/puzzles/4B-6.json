@@ -1,0 +1,78 @@
+{
+ "id": "4B-6",
+ "chapter": "ch4B",
+ "name": "바람에 실린 노래",
+ "kind": "finale",
+ "size": 5,
+ "grid": [
+  "I1 . . I1 .",
+  "T0 @ ?*I0 ?*L0 @",
+  "I1 . . . .",
+  "L1 I0 I0 I0 @",
+  ". . . . v"
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": -1,
+   "c": 0,
+   "open": "S"
+  },
+  {
+   "type": "crystal",
+   "r": 1,
+   "c": 1,
+   "open": "WE",
+   "hidden": [
+    {
+     "r": 1,
+     "c": 2
+    },
+    {
+     "r": 1,
+     "c": 3
+    }
+   ]
+  },
+  {
+   "type": "wind",
+   "r": 1,
+   "c": 4,
+   "dir": "N"
+  },
+  {
+   "type": "seed",
+   "r": 3,
+   "c": 4,
+   "open": "W",
+   "grow": {
+    "open": "WS",
+    "vines": [
+     {
+      "r": 4,
+      "c": 4,
+      "open": "NS"
+     }
+    ]
+   },
+   "land": {
+    "wind": 0,
+    "dir": "S"
+   }
+  },
+  {
+   "type": "target",
+   "r": -1,
+   "c": 3,
+   "open": "S",
+   "glyph": 0
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 4,
+   "open": "N"
+  }
+ ],
+ "bonus": null
+}

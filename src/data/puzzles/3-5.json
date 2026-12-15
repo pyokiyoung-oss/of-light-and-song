@@ -1,0 +1,81 @@
+{
+ "id": "3-5",
+ "chapter": "ch3",
+ "name": "수정의 별자리",
+ "kind": "rest",
+ "size": 3,
+ "grid": [
+  ". I1 .",
+  "?I1 @ ?I0",
+  ". ?I0 ."
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": -1,
+   "c": 1,
+   "open": "S"
+  },
+  {
+   "type": "crystal",
+   "r": 1,
+   "c": 1,
+   "open": "NESW",
+   "glyph": 1,
+   "hidden": [
+    {
+     "r": 1,
+     "c": 0
+    },
+    {
+     "r": 1,
+     "c": 2
+    },
+    {
+     "r": 2,
+     "c": 1
+    }
+   ],
+   "marks": [
+    {
+     "r": 0,
+     "c": 0
+    },
+    {
+     "r": 0,
+     "c": 2
+    },
+    {
+     "r": 2,
+     "c": 0
+    },
+    {
+     "r": 2,
+     "c": 2
+    }
+   ]
+  },
+  {
+   "type": "target",
+   "r": 1,
+   "c": -1,
+   "open": "E",
+   "glyph": 1
+  },
+  {
+   "type": "target",
+   "r": 1,
+   "c": 3,
+   "open": "W",
+   "glyph": 1
+  },
+  {
+   "type": "target",
+   "r": 3,
+   "c": 1,
+   "open": "N",
+   "glyph": 1
+  }
+ ],
+ "bonus": null
+}

@@ -1,0 +1,3 @@
+{ "id": "2A-1", "chapter": "ch2A", "name": "달을 비추는 거울", "kind": "normal", "size": 3,
+  "grid": ["I0 ~ ~", "I1 . ~", "M0 I0 I1"],
+  "objects": [ { "type": "source", "r": -1, "c": 0, "open": "S" }, { "type": "target", "r": 2, "c": 3, "open": "W" } ] }

@@ -1,0 +1,33 @@
+{
+ "id": "4B-5",
+ "chapter": "ch4B",
+ "name": "언덕 위 낮잠",
+ "kind": "rest",
+ "size": 3,
+ "grid": [
+  ". I0 .",
+  "*I0 *L1 @",
+  ". . ."
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": 1,
+   "c": -1,
+   "open": "E"
+  },
+  {
+   "type": "wind",
+   "r": 1,
+   "c": 2,
+   "dir": "S"
+  },
+  {
+   "type": "target",
+   "r": -1,
+   "c": 1,
+   "open": "S"
+  }
+ ],
+ "bonus": null
+}

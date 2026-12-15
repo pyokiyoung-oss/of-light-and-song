@@ -1,0 +1,27 @@
+{
+ "id": "5-5",
+ "chapter": "ch5",
+ "name": "라엔의 오두막 앞",
+ "kind": "rest",
+ "size": 3,
+ "grid": [
+  "I0 . .",
+  "L0 I0 L0",
+  ". . I1"
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": -1,
+   "c": 0,
+   "open": "S"
+  },
+  {
+   "type": "target",
+   "r": 3,
+   "c": 2,
+   "open": "N"
+  }
+ ],
+ "bonus": null
+}

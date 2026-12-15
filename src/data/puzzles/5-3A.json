@@ -1,0 +1,61 @@
+{
+ "id": "5-3A",
+ "chapter": "ch5",
+ "name": "두 번째 등불",
+ "kind": "normal",
+ "size": 5,
+ "grid": [
+  "!L0 @ T0 !I1 L0",
+  "!I1 . I1 . @",
+  "!L1 !I1 T3 !I1 L0",
+  "I1 . I1 . T3",
+  "L2 @ !I1 L3 ."
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": -1,
+   "c": 0,
+   "open": "S"
+  },
+  {
+   "type": "bell",
+   "r": 0,
+   "c": 1,
+   "open": "WE",
+   "note": 5,
+   "order": 1
+  },
+  {
+   "type": "bell",
+   "r": 1,
+   "c": 4,
+   "open": "NS",
+   "note": 7,
+   "order": 2
+  },
+  {
+   "type": "bell",
+   "r": 4,
+   "c": 1,
+   "open": "WE",
+   "note": 9,
+   "order": 3
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 3,
+   "open": "N"
+  }
+ ],
+ "bonus": {
+  "type": "visitAll",
+  "cells": [
+   {
+    "r": 3,
+    "c": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+{ "id": "1-6", "chapter": "ch1", "name": "숲의 첫 노래", "kind": "finale", "size": 5,
+  "grid": [ "!L1 @ v v v", "L0 L1 ~ . @", "!I0 !L0 ~ L3 L1", "L1 !I1 ~ I1 .", "L2 L0 ~ !I0 !L3" ],
+  "objects": [
+    { "type": "source", "r": 3, "c": -1, "open": "E" },
+    { "type": "target", "r": 5, "c": 1, "open": "N" },
+    { "type": "target", "r": 5, "c": 3, "open": "N" },
+    { "type": "seed", "r": 0, "c": 1, "open": "S", "grow": { "open": "SE", "vines": [ { "r": 0, "c": 2, "open": "WE" }, { "r": 0, "c": 3, "open": "WE" }, { "r": 0, "c": 4, "open": "WS" } ] } },
+    { "type": "fruit", "r": 1, "c": 4, "open": "NS" } ],
+  "bonus": null }

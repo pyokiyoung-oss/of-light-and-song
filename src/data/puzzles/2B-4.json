@@ -1,0 +1,5 @@
+{ "id": "2B-4", "chapter": "ch2B", "name": "빛의 만남", "kind": "normal", "size": 4,
+  "grid": ["!T1 L1 . I1", "I1 I1 . I0", "L2 T3 T0 L1", ". . I1 ."],
+  "objects": [ { "type": "source", "r": 0, "c": -1, "open": "E", "color": "amber" }, { "type": "source", "r": -1, "c": 3, "open": "S", "color": "rose" },
+    { "type": "target", "r": 4, "c": 2, "open": "N", "color": "coral" } ],
+  "bonus": { "type": "visitAll", "cells": [ { "r": 1, "c": 0 }, { "r": 2, "c": 0 } ] } }

@@ -1,0 +1,59 @@
+{
+ "id": "3-4A",
+ "chapter": "ch3",
+ "name": "비추는 수정",
+ "kind": "normal",
+ "size": 5,
+ "grid": [
+  "T0 I0 I0 L0 .",
+  "M0 ~ ~ @ .",
+  ". . . ?I1 .",
+  ". ~ ~ ?M0 ?L0",
+  ". . . . I1"
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": 0,
+   "c": -1,
+   "open": "E"
+  },
+  {
+   "type": "crystal",
+   "r": 1,
+   "c": 3,
+   "open": "NWS",
+   "reveal": "reflect",
+   "hidden": [
+    {
+     "r": 2,
+     "c": 3
+    },
+    {
+     "r": 3,
+     "c": 3
+    },
+    {
+     "r": 3,
+     "c": 4
+    }
+   ]
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 4,
+   "open": "N",
+   "glyph": 0
+  }
+ ],
+ "bonus": {
+  "type": "visitAll",
+  "cells": [
+   {
+    "r": 0,
+    "c": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,4 @@
+{ "id": "1-2", "chapter": "ch1", "name": "뿌리의 기억", "kind": "normal", "size": 4,
+  "grid": [ ". . L1 !I0", "I0 !I1 L3 I1", ". L0 T1 L1", ". I1 . L3" ],
+  "objects": [ { "type": "source", "r": 1, "c": -1, "open": "E" }, { "type": "target", "r": -1, "c": 3, "open": "S" } ],
+  "bonus": {"type": "visitAll", "cells": [{"r": 2, "c": 1}, {"r": 3, "c": 1}]} }

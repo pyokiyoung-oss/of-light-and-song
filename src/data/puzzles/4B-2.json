@@ -1,0 +1,41 @@
+{
+ "id": "4B-2",
+ "chapter": "ch4B",
+ "name": "엇갈린 바람",
+ "kind": "normal",
+ "size": 5,
+ "grid": [
+  "!L0 *T1 I0 I0 L0",
+  "!T0 *I1 . . L1",
+  "*I0 *L1 *I0 *I0 @",
+  "!L2 *I1 . . .",
+  ". @ . . ."
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": 2,
+   "c": -1,
+   "open": "E"
+  },
+  {
+   "type": "wind",
+   "r": 2,
+   "c": 4,
+   "dir": "S"
+  },
+  {
+   "type": "wind",
+   "r": 4,
+   "c": 1,
+   "dir": "W"
+  },
+  {
+   "type": "target",
+   "r": 1,
+   "c": 5,
+   "open": "W"
+  }
+ ],
+ "bonus": null
+}

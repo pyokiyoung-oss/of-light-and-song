@@ -1,0 +1,16 @@
+{
+  "awake": {
+    "split": 0.2188,
+    "pivotX": 0.5
+  },
+  "content": {
+    "split": 0.2383,
+    "pivotX": 0.4844
+  },
+  "point": null,
+  "sleep": null,
+  "surprised": {
+    "split": 0.2266,
+    "pivotX": 0.498
+  }
+}

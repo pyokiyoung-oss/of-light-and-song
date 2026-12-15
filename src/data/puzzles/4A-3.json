@@ -1,0 +1,53 @@
+{
+ "id": "4A-3",
+ "chapter": "ch4A",
+ "name": "숲이 기억하는 노래",
+ "kind": "normal",
+ "size": 5,
+ "grid": [
+  "I1 . . . .",
+  "L2 @ T0 @ L1",
+  ". . I1 I1 I1",
+  ". . L0 @ I0",
+  ". . . . I1"
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": -1,
+   "c": 0,
+   "open": "S"
+  },
+  {
+   "type": "bell",
+   "r": 1,
+   "c": 1,
+   "open": "WE",
+   "note": 5,
+   "order": 1
+  },
+  {
+   "type": "bell",
+   "r": 3,
+   "c": 3,
+   "open": "WN",
+   "note": 7,
+   "order": 2
+  },
+  {
+   "type": "bell",
+   "r": 1,
+   "c": 3,
+   "open": "WSE",
+   "note": 9,
+   "order": 3
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 4,
+   "open": "N"
+  }
+ ],
+ "bonus": null
+}

@@ -1,0 +1,4 @@
+{ "id": "2A-6", "chapter": "ch2A", "name": "달빛의 정원", "kind": "finale", "size": 5,
+  "grid": ["M1 ~ M1 ~ M0", "I0 . ~ . I1", "T0 ~ ~ ~ T2", "I0 . ~ . I0", "M0 ~ ~ ~ M1"],
+  "objects": [ { "type": "source", "r": 2, "c": -1, "open": "E" },
+    { "type": "target", "r": -1, "c": 2, "open": "S" }, { "type": "target", "r": 2, "c": 5, "open": "W" }, { "type": "target", "r": 5, "c": 2, "open": "N" } ] }

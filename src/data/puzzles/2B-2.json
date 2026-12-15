@@ -1,0 +1,5 @@
+{ "id": "2B-2", "chapter": "ch2B", "name": "물드는 빛", "kind": "normal", "size": 4,
+  "grid": ["I1 T3 I1 L1", ". I1 . I0", ". @ . I0", ". L2 I0 T0"],
+  "objects": [ { "type": "source", "r": 0, "c": -1, "open": "E", "color": "amber" },
+    { "type": "filter", "r": 2, "c": 1, "open": "NS", "color": "rose" },
+    { "type": "target", "r": 4, "c": 3, "open": "N", "color": "rose" } ] }

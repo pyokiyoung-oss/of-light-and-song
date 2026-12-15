@@ -1,0 +1,76 @@
+{
+ "id": "3-6A",
+ "chapter": "ch3",
+ "name": "라엔의 작업실",
+ "kind": "finale",
+ "size": 5,
+ "grid": [
+  "M1 I0 T2 I0 L1",
+  "~ ~ ~ ~ @",
+  "@ ~ ~ ~ ?M0",
+  "?L3 ?I0 ?L1 . .",
+  ". . I1 . ."
+ ],
+ "objects": [
+  {
+   "type": "source",
+   "r": -1,
+   "c": 2,
+   "open": "S"
+  },
+  {
+   "type": "crystal",
+   "r": 2,
+   "c": 0,
+   "open": "NWS",
+   "reveal": "reflect",
+   "hidden": [
+    {
+     "r": 3,
+     "c": 0
+    },
+    {
+     "r": 3,
+     "c": 1
+    },
+    {
+     "r": 3,
+     "c": 2
+    }
+   ]
+  },
+  {
+   "type": "crystal",
+   "r": 1,
+   "c": 4,
+   "open": "NS",
+   "hidden": [
+    {
+     "r": 2,
+     "c": 4
+    }
+   ]
+  },
+  {
+   "type": "target",
+   "r": 2,
+   "c": -1,
+   "open": "E"
+  },
+  {
+   "type": "target",
+   "r": 5,
+   "c": 2,
+   "open": "N",
+   "glyph": 0
+  },
+  {
+   "type": "target",
+   "r": 2,
+   "c": 5,
+   "open": "W",
+   "glyph": 1
+  }
+ ],
+ "bonus": null
+}

@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "sequence": [
+    "prologue",
+    "ch1",
+    "fork1",
+    "ch2",
+    "ch3",
+    "fork2",
+    "ch4",
+    "ch5",
+    "ending"
+  ],
+  "chapters": {
+    "prologue": {
+      "name": "나뭇잎 배 오두막",
+      "common": true,
+      "puzzles": []
+    },
+    "ch1": {
+      "name": "속삭이는 이끼숲",
+      "common": true,
+      "lantern": "life",
+      "puzzles": [
+        "1-1",
+        "1-2",
+        "1-3",
+        "1-4",
+        "1-5",
+        "1-6"
+      ],
+      "rests": [
+        "1-5"
+      ],
+      "region": "forest"
+    },
+    "ch2A": {
+      "name": "달꽃이 피는 호수",
+      "common": false,
+      "lantern": "moon",
+      "puzzles": [
+        "2A-1",
+        "2A-2",
+        "2A-3",
+        "2A-4",
+        "2A-5",
+        "2A-6"
+      ],
+      "rests": [
+        "2A-5"
+      ],
+      "region": "lake"
+    },
+    "ch2B": {
+      "name": "색을 꿈꾸는 안개계곡",
+      "common": false,
+      "lantern": "rainbow",
+      "puzzles": [
+        "2B-1",
+        "2B-2",
+        "2B-3",
+        "2B-4",
+        "2B-5",
+        "2B-6"
+      ],
+      "rests": [
+        "2B-5"
+      ],
+      "region": "mist"
+    },
+    "ch3": {
+      "name": "기억이 잠든 수정동굴",
+      "common": true,
+      "lantern": "memory",
+      "puzzles": [
+        "3-1",
+        "3-2",
+        "3-3",
+        {
+          "fork1": {
+            "A": "3-4A",
+            "B": "3-4B"
+          }
+        },
+        "3-5",
+        {
+          "fork1": {
+            "A": "3-6A",
+            "B": "3-6B"
+          }
+        }
+      ],
+      "rests": [
+        "3-5"
+      ],
+      "region": "crystal"
+    },
+    "ch4A": {
+      "name": "별을 품은 고목",
+      "common": false,
+      "lantern": "star",
+      "puzzles": [
+        "4A-1",
+        "4A-2",
+        "4A-3",
+        "4A-4",
+        "4A-5",
+        "4A-6"
+      ],
+      "rests": [
+        "4A-5"
+      ],
+      "region": "startree"
+    },
+    "ch4B": {
+      "name": "바람의 언덕",
+      "common": false,
+      "lantern": "wind",
+      "puzzles": [
+        "4B-1",
+        "4B-2",
+        "4B-3",
+        "4B-4",
+        "4B-5",
+        "4B-6"
+      ],
+      "rests": [
+        "4B-5"
+      ],
+      "region": "windhill"
+    },
+    "ch5": {
+      "name": "노래가 쉬는 섬",
+      "common": true,
+      "puzzles": [
+        "5-1",
+        {
+          "fork1": {
+            "A": "5-2A",
+            "B": "5-2B"
+          }
+        },
+        {
+          "fork2": {
+            "A": "5-3A",
+            "B": "5-3B"
+          }
+        },
+        "5-4",
+        "5-5",
+        {
+          "ending": {
+            "ending1": "5-6-1",
+            "ending2": "5-6-2",
+            "ending3": "5-6-3",
+            "ending4": "5-6-4"
+          }
+        }
+      ],
+      "rests": [
+        "5-5"
+      ],
+      "region": "isle"
+    },
+    "encore": {
+      "name": "우리의 노래",
+      "common": true,
+      "puzzles": [
+        "encore"
+      ],
+      "region": "isle"
+    }
+  },
+  "forks": {
+    "fork1": {
+      "after": "ch1",
+      "options": {
+        "A": {
+          "river": "달빛이 고인 물길",
+          "to": "ch2A",
+          "preview": "하프와 낮은 첼로",
+          "scene": "은빛 달이 비친 잔잔한 수면"
+        },
+        "B": {
+          "river": "안개가 물든 물길",
+          "to": "ch2B",
+          "preview": "나무 플루트와 부드러운 현악",
+          "scene": "라벤더·장밋빛으로 물든 안개"
+        }
+      }
+    },
+    "fork2": {
+      "after": "ch3",
+      "options": {
+        "A": {
+          "river": "별이 내려앉는 물길",
+          "to": "ch4A",
+          "preview": "하프와 멀리서 들리는 허밍",
+          "scene": "별빛이 내려앉은 거대한 신목"
+        },
+        "B": {
+          "river": "바람이 부는 물길",
+          "to": "ch4B",
+          "preview": "플루트와 바람 소리",
+          "scene": "풀잎이 물결치는 넓은 언덕"
+        }
+      }
+    }
+  },
+  "endings": [
+    {
+      "id": "ending1",
+      "name": "달빛의 노래",
+      "when": {
+        "fork1": "A",
+        "fork2": "A"
+      }
+    },
+    {
+      "id": "ending2",
+      "name": "바람에 실린 편지",
+      "when": {
+        "fork1": "A",
+        "fork2": "B"
+      }
+    },
+    {
+      "id": "ending3",
+      "name": "꽃으로 피어난 기억",
+      "when": {
+        "fork1": "B",
+        "fork2": "A"
+      }
+    },
+    {
+      "id": "ending4",
+      "name": "세상의 작은 선율",
+      "when": {
+        "fork1": "B",
+        "fork2": "B"
+      }
+    }
+  ],
+  "encore": {
+    "id": "encore",
+    "name": "우리의 노래",
+    "requires": [
+      "ending1",
+      "ending2",
+      "ending3",
+      "ending4"
+    ]
+  },
+  "lanterns": [
+    "life",
+    "moon",
+    "rainbow",
+    "memory",
+    "star",
+    "wind"
+  ]
+}

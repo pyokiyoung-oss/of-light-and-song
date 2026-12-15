@@ -1,0 +1,477 @@
+{
+  "_설명": "지역별 그림·빛 색·환경 연출. 좌표는 배경 그림의 비율(0~1). 그림이 없는 지역은 ready=false. key: 지역 조성(D장조에서 반음 수). ambient: 지역 환경 연출(rays 빛줄기, moonrays 달빛, leaves 떨어지는 잎, petals 꽃잎, seeds 민들레 씨, ripples 물 동그라미, sparkle 수정 반짝임, stars 별, mistdrift 안개 띠).",
+  "forest": {
+    "name": "속삭이는 이끼숲",
+    "ready": true,
+    "background": "backgrounds/moss_forest.jpg",
+    "light": [
+      233,
+      178,
+      88
+    ],
+    "lightCore": [
+      255,
+      238,
+      196
+    ],
+    "unlit": [
+      176,
+      182,
+      190
+    ],
+    "target": {
+      "bud": "devices/bud.png",
+      "bloom": "devices/flower_blue.png"
+    },
+    "bloomFlowers": [
+      "devices/flower_white.png",
+      "devices/flower_violet.png",
+      "devices/flower_pink.png"
+    ],
+    "fog": [
+      196,
+      210,
+      226
+    ],
+    "water": [
+      [
+        0,
+        0.705,
+        1,
+        0.81
+      ],
+      [
+        0.24,
+        0.245,
+        0.52,
+        0.285
+      ]
+    ],
+    "glows": [
+      [
+        0.257,
+        0.218,
+        0.022
+      ],
+      [
+        0.17,
+        0.25,
+        0.03
+      ]
+    ],
+    "firefly": [
+      226,
+      214,
+      150
+    ],
+    "ambient": [
+      "rays",
+      "leaves"
+    ]
+  },
+  "lake": {
+    "name": "달꽃이 피는 호수",
+    "ready": true,
+    "background": "backgrounds/moon_lake.jpg",
+    "light": [
+      128,
+      214,
+      228
+    ],
+    "lightCore": [
+      228,
+      250,
+      255
+    ],
+    "unlit": [
+      170,
+      182,
+      200
+    ],
+    "target": {
+      "bud": "devices/bud.png",
+      "bloom": "devices/flower_white.png"
+    },
+    "bloomFlowers": [
+      "devices/flower_white.png",
+      "devices/flower_blue.png"
+    ],
+    "fog": [
+      190,
+      205,
+      235
+    ],
+    "water": [
+      [
+        0,
+        0.24,
+        1,
+        0.3
+      ],
+      [
+        0,
+        0.7,
+        1,
+        0.83
+      ]
+    ],
+    "glows": [
+      [
+        0.37,
+        0.18,
+        0.06
+      ],
+      [
+        0.8,
+        0.2,
+        0.035
+      ],
+      [
+        0.085,
+        0.72,
+        0.035
+      ],
+      [
+        0.87,
+        0.768,
+        0.04
+      ]
+    ],
+    "firefly": [
+      200,
+      230,
+      240
+    ],
+    "ambient": [
+      "ripples",
+      "moonrays"
+    ]
+  },
+  "mist": {
+    "name": "색을 꿈꾸는 안개계곡",
+    "ready": true,
+    "background": "backgrounds/mist_valley.jpg",
+    "light": [
+      236,
+      150,
+      170
+    ],
+    "lightCore": [
+      255,
+      226,
+      232
+    ],
+    "unlit": [
+      184,
+      176,
+      196
+    ],
+    "target": {
+      "bud": "devices/bud.png",
+      "bloom": "devices/flower_pink.png"
+    },
+    "bloomFlowers": [
+      "devices/flower_pink.png",
+      "devices/flower_violet.png",
+      "devices/flower_white.png"
+    ],
+    "fog": [
+      226,
+      206,
+      226
+    ],
+    "water": [
+      [
+        0,
+        0.765,
+        1,
+        0.86
+      ]
+    ],
+    "glows": [
+      [
+        0.87,
+        0.17,
+        0.035
+      ],
+      [
+        0.77,
+        0.245,
+        0.03
+      ]
+    ],
+    "firefly": [
+      240,
+      214,
+      228
+    ],
+    "ambient": [
+      "mistdrift",
+      "petals"
+    ]
+  },
+  "crystal": {
+    "name": "기억이 잠든 수정동굴",
+    "ready": true,
+    "background": "backgrounds/crystal_cave.jpg",
+    "light": [
+      196,
+      176,
+      240
+    ],
+    "lightCore": [
+      244,
+      238,
+      255
+    ],
+    "unlit": [
+      170,
+      170,
+      198
+    ],
+    "target": {
+      "bud": "devices/bud.png",
+      "bloom": "devices/flower_violet.png"
+    },
+    "bloomFlowers": [
+      "devices/flower_violet.png",
+      "devices/flower_white.png"
+    ],
+    "fog": [
+      196,
+      190,
+      228
+    ],
+    "water": [
+      [
+        0,
+        0.285,
+        1,
+        0.335
+      ]
+    ],
+    "glows": [
+      [
+        0.42,
+        0.24,
+        0.04
+      ],
+      [
+        0.07,
+        0.68,
+        0.04
+      ],
+      [
+        0.68,
+        0.79,
+        0.035
+      ],
+      [
+        0.93,
+        0.67,
+        0.04
+      ]
+    ],
+    "firefly": [
+      222,
+      212,
+      250
+    ],
+    "ambient": [
+      "sparkle"
+    ]
+  },
+  "startree": {
+    "name": "별을 품은 고목",
+    "ready": true,
+    "background": "backgrounds/star_tree.jpg",
+    "light": [
+      236,
+      170,
+      196
+    ],
+    "lightCore": [
+      255,
+      232,
+      240
+    ],
+    "unlit": [
+      180,
+      168,
+      190
+    ],
+    "target": {
+      "bud": "devices/bud.png",
+      "bloom": "devices/flower_pink.png"
+    },
+    "bloomFlowers": [
+      "devices/flower_pink.png",
+      "devices/flower_white.png"
+    ],
+    "fog": [
+      206,
+      186,
+      222
+    ],
+    "water": [],
+    "glows": [
+      [
+        0.56,
+        0.21,
+        0.04
+      ],
+      [
+        0.74,
+        0.24,
+        0.03
+      ],
+      [
+        0.3,
+        0.2,
+        0.03
+      ],
+      [
+        0.85,
+        0.68,
+        0.03
+      ]
+    ],
+    "firefly": [
+      246,
+      214,
+      228
+    ],
+    "ambient": [
+      "stars",
+      "rays"
+    ]
+  },
+  "windhill": {
+    "name": "바람의 언덕",
+    "ready": true,
+    "background": "backgrounds/wind_hill.jpg",
+    "light": [
+      216,
+      222,
+      140
+    ],
+    "lightCore": [
+      250,
+      252,
+      222
+    ],
+    "unlit": [
+      176,
+      186,
+      170
+    ],
+    "target": {
+      "bud": "devices/bud.png",
+      "bloom": "devices/flower_white.png"
+    },
+    "bloomFlowers": [
+      "devices/flower_white.png",
+      "devices/flower_blue.png"
+    ],
+    "fog": [
+      214,
+      228,
+      214
+    ],
+    "water": [],
+    "glows": [
+      [
+        0.13,
+        0.18,
+        0.03
+      ],
+      [
+        0.27,
+        0.17,
+        0.025
+      ]
+    ],
+    "firefly": [
+      240,
+      246,
+      210
+    ],
+    "ambient": [
+      "seeds",
+      "rays"
+    ]
+  },
+  "isle": {
+    "name": "노래가 쉬는 섬",
+    "ready": true,
+    "background": "backgrounds/song_isle.jpg",
+    "light": [
+      240,
+      214,
+      170
+    ],
+    "lightCore": [
+      255,
+      246,
+      226
+    ],
+    "unlit": [
+      184,
+      178,
+      176
+    ],
+    "target": {
+      "bud": "devices/bud.png",
+      "bloom": "devices/flower_white.png"
+    },
+    "bloomFlowers": [
+      "devices/flower_white.png",
+      "devices/flower_violet.png",
+      "devices/flower_pink.png"
+    ],
+    "fog": [
+      222,
+      210,
+      226
+    ],
+    "water": [
+      [
+        0.25,
+        0.27,
+        0.75,
+        0.31
+      ]
+    ],
+    "glows": [
+      [
+        0.37,
+        0.27,
+        0.035
+      ],
+      [
+        0.72,
+        0.26,
+        0.03
+      ],
+      [
+        0.08,
+        0.3,
+        0.03
+      ],
+      [
+        0.92,
+        0.3,
+        0.03
+      ]
+    ],
+    "firefly": [
+      255,
+      232,
+      190
+    ],
+    "ambient": [
+      "petals",
+      "rays"
+    ]
+  }
+}

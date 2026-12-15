@@ -1,0 +1,6 @@
+{ "id": "2B-3", "chapter": "ch2B", "name": "두 송이의 꽃", "kind": "normal", "size": 4,
+  "grid": ["L3 !I1 I0 T0", "T1 I0 I0 L2", "@ . . I0", "L2 !I1 I0 T0"],
+  "objects": [ { "type": "source", "r": 1, "c": -1, "open": "E", "color": "amber" },
+    { "type": "filter", "r": 2, "c": 0, "open": "NS", "color": "rose" },
+    { "type": "target", "r": -1, "c": 3, "open": "S", "color": "amber" }, { "type": "target", "r": 4, "c": 3, "open": "N", "color": "rose" } ],
+  "bonus": { "type": "visitAll", "cells": [ { "r": 0, "c": 1 }, { "r": 0, "c": 2 } ] } }
