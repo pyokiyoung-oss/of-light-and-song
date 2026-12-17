@@ -9,6 +9,10 @@
 
 A calm, portrait-mode puzzle game for phones. Tap mossy stone tiles to rotate them and guide the light from its spring to a flower bud. Each path you connect becomes a harp melody, and the melodies you solve grow into each region's song. No failure, timers, scores, ads or payments.
 
+## 바로 하기 (Play)
+휴대폰 브라우저에서 열면 바로 할 수 있어요: **https://pyokiyoung-oss.github.io/of-light-and-song/**
+(브라우저 메뉴의 "홈 화면에 추가"를 누르면 앱처럼 아이콘으로 열 수 있어요.)
+
 ## 실행하기 (Run)
 1. Node.js(LTS)를 설치합니다: https://nodejs.org
 2. 이 폴더에서 `npm install`
